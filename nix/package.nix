@@ -10,19 +10,19 @@ let
   src = fetchFromGitHub {
     owner = "RogerNavelsaker";
     repo = "mycelium";
-    rev = "342f20c53d5ceac3ce6e6974d566aa8da67df64f";
-    hash = "sha256-mvQN9O2WszZNWp0vcjjQaxe8UA2+inI2Jz68miLF0sM=";
+    rev = "e0ad5f5dc9033f244b5b102e91a7fd7e2c936cf1";
+    hash = "sha256-1J5++7+4pj/Etqoc6OmZpwE25Ykqp7O1hbU+rhDsMoA=";
   };
 in rustPlatform.buildRustPackage {
   pname = "mycelium";
-  version = "0.1.0-342f20c5";
+  version = "0.1.0-e0ad5f5d";
 
   inherit src;
 
   cargoLock = {
     lockFile = "${src}/Cargo.lock";
     outputHashes = {
-      "rhizome-0.1.0" = "sha256-JAcQPrMbQnxtHdPHMZTfaAinzIy+HXbPMYAPPqvLBhg=";
+      "rhizome-0.1.0" = "sha256-iX8CoDtyl94+D9LRquoqvUvVm8HzI/0nXltDaSJVNyo=";
     };
   };
 
