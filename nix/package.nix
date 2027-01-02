@@ -10,12 +10,12 @@ let
   src = fetchFromGitHub {
     owner = "RogerNavelsaker";
     repo = "mycelium";
-    rev = "bc5d7dd8efba195b7c03b70d6d8da34e57fe4639";
-    hash = "sha256-IRkM9qz1DExnoQHv2W8zQL4fGD+R0wzc2jhZCu8qW+A=";
+    rev = "4f55d1b15145f2fa54ce9f662f227aa6f2cc252f";
+    hash = "sha256-0hkNFzxPYYkb/pteARLX3CwKxHqgKatgbsq3/zV/vSU=";
   };
 in rustPlatform.buildRustPackage {
   pname = "mycelium";
-  version = "0.1.0-bc5d7dd8";
+  version = "0.1.0-4f55d1b1";
 
   inherit src;
 
